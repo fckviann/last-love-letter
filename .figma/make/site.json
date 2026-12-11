@@ -1,0 +1,10 @@
+{
+  "description": "A private digital keepsake guiding users through a love letter, curated relationship memories, and an interactive photo-book experience.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
