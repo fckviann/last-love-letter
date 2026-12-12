@@ -866,14 +866,8 @@ function LetterReader({
     <main className="letter-reader">
       <MusicPanel audio={audio} />
       <header className="letter-header">
-        <span>Writing</span>
         <p>01 — A LETTER FOR CLARINTA</p>
         <h1>Last Love Letter</h1>
-        <div className="letter-meta">
-          <span>FROM VIAN</span>
-          <i />
-          <span>READ SLOWLY</span>
-        </div>
       </header>
       <article className="paper-letter">
         <div className="paper-rule" />
