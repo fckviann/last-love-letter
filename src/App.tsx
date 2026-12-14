@@ -405,7 +405,8 @@ const LETTER_SECTIONS = [
       "Thank you for being my favorite part of a chapter I wish could have lasted longer.",
       "I'll wait for you to comeback to me, even if it means i'll wait forever, i want us to be together again.",
       "Congratulations for finally finishing your 3rd semester yaa, you are a great and smart woman, i always know that you can.",
-      "Next semester, maybe there will be no one standing in your way of getting the perfect grades you've always tell me you dreaming for.",
+      "Next semester, maybe there will be no one standing in your way of getting the perfect grades you've always tell me you dreaming for (me).",
+      
       "I'm so sorry Clar, i'm proud of you, and thank you so much",
       "Goodbye, Clarinta. Or maybe, see you sayangg.",
     ],
